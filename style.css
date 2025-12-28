@@ -1,0 +1,20 @@
+*, 
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0; /*CSS reset type and cancel out some reset style*/
+}
+
+a {
+    text-decoration: none; /*remove default underline from link*/
+}
+
+img, 
+picture, 
+svg {
+    max-width: 100%; /*To set the image to 100%*/
+    display: block;
+}
